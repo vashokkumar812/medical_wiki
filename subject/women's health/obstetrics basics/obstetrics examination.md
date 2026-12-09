@@ -1,0 +1,184 @@
+## examination anatomy
+- gravid uterus
+	- palpable by 12-14 weeks
+	- depends on adiposity
+
+## position 
+- Blood pressure
+	- woman sitting with her feet on the floor
+	- initially measured at both arms
+		- if equal
+			- measure right arm only on subsequent visits
+- if third trimester
+	- avoid supine position
+		- if need to place on supine position
+			- slight left lateral tilt, using a pillow under the right hip/flank, to avoid venocaval compression
+	- lie at 30' with pillow or bed head tilt
+
+## general appearance
+- measure height, weight, BMI at her booking visit
+	- if underweight or overweight
+		- measure  at subsequent visits
+		- refer to dietitian early in pregnancy 
+		- refer to anesthesia antenatally
+- pallor
+	- most common cause - IDA
+	- others - Vitamin B12, folate deficiency , thalassaemia
+- jaundice
+	- pregnancy-related causes such as AFLP (acute fatty liver of pregnancy), obstetric cholestasis, pre-eclampsia or HELLP (Haemolysis, Elevated Liver enzymes, Low Platelets) syndrome.
+	- viral hepatitis
+	- gallstones
+	- drug-induced
+- blood pressure
+	- 1st & 2nd trimesters → ↓ Systolic BP + ↓ Diastolic BP
+		  - Diastolic BP may become unrecordable → ↓ Peripheral vascular resistance.
+	- 3rd trimester → BP returns to pre-pregnancy levels.
+- heart rate
+	- ↑ 10–20 bpm above baseline.
+	- Persistent HR >100 bpm → Investigate underlying cause
+- hands
+	- Carpal tunnel syndrome → Common in pregnancy
+		  - Tingling, numbness and pain → Reproduced by pressing anterior aspect of wrist
+	- Pallor of palmar creases → Anaemia 
+- face
+	- Facial oedema (periorbital / generalised) → May indicate pre-eclampsia
+	- Difficult to assess without previous examination → Ask patient / partner about recent facial swelling
+- neck and chest
+	- Pregnancy → Neck oedema + breast hypertrophy
+		- May cause difficult intubation and ventilation under GA
+		- Regional anaesthesia preferred
+	- Initial antenatal examination:
+		- Thyroid → Check for goitre / nodules
+		- Breasts → Assess for masses, nipple inversion, asymmetry and previous surgery
+			- May affect breastfeeding → Consider antenatal lactation consultation
+		- Educate women on routine breast self-examination
+- abdomen
+	- Symphyseal–fundal height (SFH):
+		- Measurement → Fundus (midline) to symphysis pubis using non-elastic tape
+		- 20 weeks → Fundus at umbilicus
+		- After 20 weeks → SFH (cm) ≈ Gestational age (weeks) ± 3 cm
+		- Record at every antenatal visit → Monitor growth trend
+		- Causes of discrepancy:
+			- Incorrect EDC
+			- Maternal obesity
+			- Uterine fibroids
+			- Multiple pregnancy
+			- Abnormal fetal growth
+			- Abnormal liquor volume
+		- Clinical concern → Refer for ultrasound
+	
+	- Leopold manoeuvres (2nd & 3rd trimester):
+		- Assess → Fetal lie, presentation, position and engagement
+		- Fetal lie → Relation of fetal long axis to maternal long axis
+			- Longitudinal / Transverse / Oblique
+		- Fetal presentation → Fetal part closest to maternal pelvis
+			- Cephalic → Head presenting
+			- Breech → Sacrum / Knees / Feet presenting
+			- Malpresentation → Shoulder / Brow / Face / Umbilical cord
+			- Unidentified presentation → Ultrasound, especially after 36 weeks
+		- Fetal position → Relation of fetal part to maternal right / left side
+			- Cephalic → Occiput:
+				- OA → Occiput anterior
+				- OP → Occiput posterior
+				- ROT / LOT → Occiput transverse
+		- Engagement → Proportion of fetal head descended into maternal pelvis
+			- Expressed in fifths → Fifths palpable abdominally / Fifths in pelvis
+			- May occur before or during labour (especially multiparous women)
+	
+	- Fetal heart rate (FHR) auscultation:
+		- After abdominal palpation and identification of fetal orientation
+		- Auscultate over anterior-most shoulder → Pinard stethoscope / Electronic Doppler
+		- Normal FHR (3rd trimester) → 110–160 bpm
+		- FHR >160 bpm → May occur during fetal activity; continue auscultation until <160 bpm
+		- FHR <110 bpm:
+			- Compare with maternal HR → Exclude maternal heart rate
+			- If fetal → Left lateral position
+			- No recovery within 30 seconds → Seek immediate assistance
+	
+	- FHR monitoring during labour:
+		- Intermittent auscultation OR Continuous electronic fetal monitoring
+		- Choice → Based on maternal and fetal risk factors
+		- Consult local fetal heart rate assessment guidelines
+- genitals
+	- External genital examination:
+		- Assess for vaginal discharge and vulval lesions (e.g. HSV)
+		- If indicated → Speculum examination
+	
+	- Speculum examination:
+		- Usually Graves speculum
+		- Part labia majora and minora
+		- Insert speculum → Gentle downward pressure along posterior vaginal wall
+		- Open speculum → Visualise cervix
+			- Cervix usually posterior in upper vagina → May be anterior / laterally deviated
+		- Inspect vaginal walls → Lesions / Discharge / Bleeding
+		- Inspect cervix → Lesions / Ectropion / Fluid from cervical os
+			- Fluid → Blood / Liquor / Pus / Normal cervical discharge
+		- Suspected ruptured membranes → Valsalva manoeuvre may reveal pooling of liquor
+	
+	- Vaginal examination:
+		- Insert index + middle fingers of dominant hand gently into vagina
+		- Assess cervix using 5 features (Bishop score):
+			- Dilatation → Cervical opening at internal os (cm)
+				- Full dilatation → 10 cm → Beginning of 2nd stage of labour
+			- Length (Effacement) → Initially 3–4 cm → Progressively becomes paper-thin
+			- Consistency → Soft / Medium / Firm
+				- Prelabour cervix → Firm (tip of nose) → Gradually softens
+			- Position → Posterior → Mid → Anterior
+			- Station → Presenting part in relation to ischial spines
+				- Measured in cm above (−) / below (+) ischial spines
+				- Ischial spines → Approximately 5 and 7 o'clock vaginally
+		- During labour, additionally assess:
+			- Fetal head position
+			- Application to cervix
+			- Caput
+			- Moulding
+- lower limbs
+	- Lower limb examination → Patient lying down
+		- Inspection → Assess oedema
+			- Ask whether oedema is usual or increased
+			- If present → Check pitting from ankle upwards bilaterally
+		- Palpation → Check calves and ankles for tenderness (DVT)
+	
+	- Neurological examination (especially if hypertension):
+		- Patellar reflexes → Usually normal to brisk in pregnancy
+		- Clonus → Assess at ankle by sudden upward dorsiflexion
+			- 1–2 beats → Acceptable in pregnancy
+		- Increased reflexes / Clonus → May indicate neurological irritation due to pre-eclampsia → Prompt assessment required
+- urinalysis
+	- First antenatal visit → Midstream urine (MSU) → Exclude UTI
+	- Subsequent visits → Urine dipstick if:
+		- Suspected UTI
+		- Signs/symptoms of pre-eclampsia → Check proteinuria
+- obstetric ultrasound
+	- First-trimester ultrasound:
+		- Pregnancy dating
+		- 11–13 weeks → Aneuploidy screening:
+			- Ultrasound → Fetal nuchal thickness
+			- Blood tests → β-hCG + PAPP-A
+			- Maternal demographics
+			- Risk assessment → Trisomy 21, 18 and 13
+		- Following risk assessment → Testing options:
+			- Invasive diagnostic → CVS / Amniocentesis
+			- Non-invasive → Cell-free fetal DNA in maternal blood (NIPT)
+	
+	- Second-trimester ultrasound (18–20 weeks):
+		- Fetal morphology → Assess:
+			- Head, face, chest, heart, abdomen, limbs and spine
+		- Placental location → Identify low-lying placenta
+			- Low-lying placenta → Repeat ultrasound at ~34 weeks
+		- Fetal abnormality → Tertiary referral for advice and management
+	
+	- Further ultrasound (growth and fetal wellbeing):
+		- Fetal growth measurements:
+			- Head circumference (HC)
+			- Biparietal diameter (BPD)
+			- Abdominal circumference (AC)
+			- Femur length (FL)
+			- → Estimate fetal weight
+		- Liquor volume:
+			- Single deepest pool (SDP)
+			- Amniotic fluid index (AFI) → Sum of deepest pools in 4 uterine quadrants
+		- Placental location → Reassess
+		- Fetal wellbeing → Doppler blood flow:
+			- Umbilical artery
+			- Middle cerebral artery (MCA)

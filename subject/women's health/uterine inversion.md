@@ -61,7 +61,7 @@
 - Hypotension + bradycardia
 - Urinary retention
 - Confirmation
-	- Bimanual examination
+	- [[Bimanual examination]]
 
 ## Differential diagnosis
 - Uterine atony

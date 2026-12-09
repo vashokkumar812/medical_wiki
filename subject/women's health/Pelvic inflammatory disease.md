@@ -87,7 +87,7 @@ aliases:
 		- Poor predictor
 	- Absence of cervical/adnexal tenderness
 		- Makes PID less likely
-	- If unable to perform bimanual examination
+	- If unable to perform [[bimanual examination]]
 	- Still commence empiric treatment if suspicion high
 - Differential diagnoses
 	- Ectopic pregnancy

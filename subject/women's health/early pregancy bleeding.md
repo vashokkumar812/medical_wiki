@@ -67,7 +67,7 @@
 	- Speculum Examination
 		- Remove tissue from cervical os
 		- Send tissue for histopathology
-	- Bimanual Examination
+	- [[Bimanual Examination]]
 	- Pelvic tenderness or cervical motion tenderness
 		- Requires urgent specialist assessment
 - Investigations

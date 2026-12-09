@@ -61,7 +61,7 @@
 		- Hypertonicity
 		- Pain
 		- Vaginismus
-	- Bimanual examination
+	- [[Bimanual examination]]
 		- Exclude pelvic pathology
 
 - Diagnosis

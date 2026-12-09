@@ -4,68 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "28d7c1277741da5b",
+        "id": "bbd8bca8d89b95dd",
         "type": "tabs",
         "children": [
           {
-            "id": "efc142bead3b35d5",
+            "id": "2bd09993dc028442",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "subject/vasculitides.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "vasculitides"
-            }
-          },
-          {
-            "id": "fb2ef034d7cb6c54",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Differential diagnosis/cough.md",
+                "file": "subject/women's health/obstetrics basics/obstetrics examination.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cough"
-            }
-          },
-          {
-            "id": "613c051ca8ae609b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "subject/ENT/diseases/vertigo.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "vertigo"
-            }
-          },
-          {
-            "id": "2078c7014ef0d2b8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Differential diagnosis/Ear pain.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ear pain"
+              "title": "obstetrics examination"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -99,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pancreatic dis",
+                "query": "bimanual exa",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -140,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Differential diagnosis/cough.md",
+                "file": "subject/women's health/obstetrics basics/obstetrics examination.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -159,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Differential diagnosis/cough.md",
+                "file": "bimanual examination.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -211,12 +167,12 @@
               "title": "Outline"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -230,10 +186,18 @@
       "consolidate-to-pdf:Consolidate vault to PDF": false
     }
   },
-  "active": "fb2ef034d7cb6c54",
+  "active": "2bd09993dc028442",
   "lastOpenFiles": [
-    "subject/dermatology/dermoid cyst.md",
+    "subject/women's health/obstetrics basics/obstetrics history.md",
+    "subject/women's health/obstetrics basics/obstetrics examination.md",
+    "subject/women's health/amenorrhea.md",
+    "bimanual examination.md",
+    "subject/women's health/obstetrics basics",
+    "subject/women's health/uterine inversion.md",
+    "subject/women's health/early pregancy bleeding.md",
+    "subject/Gastrointestinal system/basics/Gastrointestinal system history and examination.md",
     "Differential diagnosis/cough.md",
+    "subject/dermatology/dermoid cyst.md",
     "subject/dermatology/blistering disorders.md",
     "subject/dermatology/impetigo 1.md",
     "subject/dermatology/impetigo.md",
@@ -251,13 +215,6 @@
     "Differential diagnosis/abdominal pain.md",
     "subject/cardiovascular system/ischemic heart disease.md",
     "subject/genitourinary system/Proteinuria.md",
-    "subject/genitourinary system/IgA nephropathy.md",
-    "subject/genitourinary system/Glomerulonephritis.md",
-    "subject/Gastrointestinal system/congenital anomalies of GIT.md",
-    "Differential diagnosis/murmur.md",
-    "subject/Gastrointestinal system/pancreatitis.md",
-    "subject/Gastrointestinal system/pancreatic disorders.md",
-    "subject/Gastrointestinal system/bowel obstruction.md",
     "subject/mental health/basics",
     "AMC questions",
     "subject/Untitled",
@@ -267,7 +224,6 @@
     "amc clinicals.zip",
     "subject/cardiovascular system/ECG",
     "subject/mental health/children mental health",
-    "frontend/app/theme-registry.jsx",
     "images/Pasted image 20261104130546.png",
     "images/cervical-screening-quick-reference-guide_page-0001.jpg",
     "images/cervical-screening-quick-reference-guide_page-0002.jpg",
